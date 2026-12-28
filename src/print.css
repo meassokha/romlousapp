@@ -1,0 +1,45 @@
+/* Off-screen A4 layout that mirrors the Wing Bank paper form; captured to PDF. */
+#print-root { position: fixed; left: -10000px; top: 0; width: 794px; }
+#print-root, #print-root * { box-sizing: border-box; }
+#print-root .page {
+  position: relative; width: 794px; height: 1123px; padding: 34px 54px 50px; overflow: hidden;
+  background: #fff; color: #000; font-family: 'Tinos', 'Times New Roman', 'Noto Sans Khmer', serif; font-size: 11.5px; line-height: 1.25;
+}
+#print-root .km { font-family: 'Noto Sans Khmer', 'Khmer OS', sans-serif; font-size: 10.5px; line-height: 1.35; }
+#print-root .logo { display: block; height: 28px; margin-bottom: 4px; }
+#print-root h1 { margin: 0; text-align: center; font-size: 22px; color: #1f7a45; letter-spacing: .2px; }
+#print-root h2.km { margin: 2px 0 6px; text-align: center; font-size: 25px; font-weight: 700; color: #111; line-height: 1.5; }
+#print-root .sub { margin: 0; text-align: center; font-size: 12px; }
+#print-root .sub.km { font-size: 11px; margin-bottom: 10px; }
+#print-root .ref { margin: 2px 0; font-size: 12px; }
+#print-root .ref.km { font-size: 11px; margin-bottom: 8px; }
+#print-root h3 { margin: 14px 0 6px; font-size: 14px; color: #1f7a45; font-weight: 700; }
+#print-root h3 .km { font-size: 14px; font-weight: 700; }
+#print-root table { width: 100%; border-collapse: collapse; table-layout: fixed; margin: 0; }
+#print-root table.gap { margin-top: 8px; }
+#print-root td { border: 1px solid #222; padding: 3px 6px; vertical-align: top; word-wrap: break-word; overflow-wrap: anywhere; }
+#print-root tr { height: 40px; }
+#print-root tr.tall { height: 46px; }
+#print-root col.c1 { width: 19%; } #print-root col.c2 { width: 31%; }
+#print-root col.cf1 { width: 19%; } #print-root col.cf2 { width: 81%; }
+#print-root td.lab { background: #e9f3ee; font-size: 11px; }
+#print-root td.lab .km { font-size: 10.5px; }
+#print-root td.lab .cur { margin-top: 2px; font-size: 10.5px; }
+#print-root td.val { font-size: 12px; }
+#print-root td.val.b { font-weight: 700; }
+#print-root td.khv { font-size: 12px; }
+#print-root td.val .km, #print-root .cb .km { font-size: 10.5px; }
+#print-root .opts { display: flex; flex-wrap: wrap; gap: 0 9px; font-size: 11px; }
+#print-root .opts.km { font-size: 10.5px; }
+#print-root .cb { display: inline-flex; align-items: flex-start; gap: 3px; margin-right: 2px; }
+#print-root .cb i { flex: none; display: inline-block; width: 10px; height: 10px; margin-top: 2px; border: 1px solid #000; background: #fff; }
+#print-root .cb i svg { display: block; width: 100%; height: 100%; }
+#print-root .pc .pcrow { display: flex; gap: 6px; align-items: flex-start; font-size: 11px; }
+#print-root .pc .pcrow .km { margin-left: 2px; }
+#print-root .consent { font-size: 11px; line-height: 1.3; }
+#print-root .consent p { margin: 0 0 3px; }
+#print-root .consent .q { margin: 2px 0 3px 14px; }
+#print-root .note { margin: 8px 0 0; font-size: 10.5px; line-height: 1.35; }
+#print-root .sl { display: block; text-align: center; padding-top: 14px; }
+#print-root .dec { font-size: 13px; } #print-root .dec.red { color: #c00; } #print-root .dec.red .cb i { border-color: #c00; }
+#print-root .foot { position: absolute; left: 0; right: 0; bottom: 22px; text-align: center; font-size: 10.5px; }

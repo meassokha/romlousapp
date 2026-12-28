@@ -1,0 +1,27 @@
+{
+  "name": "romlous-leasing-form",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "sku:build": "node scripts/build-skus.mjs"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^6.0.1",
+    "@fontsource/noto-sans-khmer": "^6.0.0",
+    "@fontsource/noto-serif-khmer": "^6.0.0",
+    "@fontsource/tinos": "^6.0.1",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "vite": "^8.4.6",
+    "xlsx": "^0.18.5"
+  }
+}
